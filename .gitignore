@@ -1,0 +1,21 @@
+# Nothing is committed unless it is listed here, so settings, logs and personal files stay out.
+/*
+!/.gitignore
+!/.gitattributes
+!/AGENTS.md
+!/CLAUDE.md
+!/LICENSE
+!/README.md
+!/THIRD-PARTY.md
+!/config.default.json
+!/rebuild.cmd
+!/start.cmd
+!/knowledge/
+!/playnite/
+!/setup/
+!/src/
+!/ui/
+/knowledge/this-pc.md
+bin/
+obj/
+/setup/out/

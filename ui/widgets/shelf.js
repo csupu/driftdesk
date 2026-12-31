@@ -1,0 +1,7 @@
+import { toast } from '../core.js';
+export default { name: 'App shelf', about: 'Shortcuts you keep in the desktop-shortcuts folder', size: [900, 520], interactive: true, defaults: { icon: 48, hide: '' }, settings: [{ key: 'icon', label: 'Icon size', type: 'range', min: 24, max: 96 }, { key: 'hide', label: 'Hide these, one name per line', rows: 5 }],
+  mount(root, { opts, call, el }) { const grid = el('div.sg'), q = el('input', { placeholder: 'Find an app', 'aria-label': 'Find an app', oninput: () => draw() }); grid.style.setProperty('--ic', opts.icon + 'px'); root.append(el('div.card', {}, q, grid)); let all = [];
+    const hide = new Set(opts.hide.split('\n').map(s => s.trim().toLowerCase())), tiles = new Map();
+    const tile = a => { const i = el('img', { alt: '' }); call('apps.icon', { id: a.id }).then(u => u ? i.src = u : i.remove(), () => i.remove()); return el('button', { title: a.name, onclick: () => call('apps.launch', { id: a.id }).catch(e => toast(e.message)) }, i, el('span', {}, a.name)); };
+    const draw = () => { const s = q.value.trim().toLowerCase(); grid.replaceChildren(...all.filter(a => !hide.has(a.name.toLowerCase()) && a.name.toLowerCase().includes(s)).map(a => tiles.get(a.id) ?? tiles.set(a.id, tile(a)).get(a.id))); if (!all.length) grid.replaceChildren(el('p.empty', {}, 'Put shortcuts in a folder named desktop-shortcuts, next to config.json, and they show up here.')); };
+    call('apps.shelf').then(l => { all = l; draw(); }, e => toast(e.message)); } };

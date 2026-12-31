@@ -1,0 +1,3 @@
+export default { name: 'Calendar', about: 'This month at a glance', size: [340, 300],
+  mount(root, { every, el }) { const c = el('div.card'); root.append(c); every(60000, () => { const d = new Date(), y = d.getFullYear(), m = d.getMonth(), n = new Date(y, m + 1, 0).getDate();
+    c.replaceChildren(el('h4', {}, d.toLocaleDateString([], { month: 'long', year: 'numeric' })), el('div.grid', {}, [...'SMTWTFS'].map(x => el('i', {}, x)), Array.from({ length: new Date(y, m, 1).getDay() }, () => el('span')), Array.from({ length: n }, (_, i) => el('span' + (i + 1 === d.getDate() ? '.now' : ''), {}, i + 1)))); }); } };

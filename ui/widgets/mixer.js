@@ -1,0 +1,8 @@
+import { toast } from '../core.js';
+export default { name: 'Volume mixer', about: 'Volume for every app and your output device, with EarTrumpet', size: [420, 340], interactive: true,
+  mount(root, { call, el, every }) { const c = el('div.card'); root.append(c); let held = false; const fail = e => toast(e.message);
+    const row = (label, app, v, muted) => { const o = el('output', {}, Math.round(v * 100)); return el('div.vr' + (muted ? '.muted' : ''), {}, el('button', { title: muted ? 'Unmute' : 'Mute', onclick: () => call('mixer.set', { app, mute: !muted }).then(read, fail) }, label), el('input', { type: 'range', min: 0, max: 100, value: v * 100, 'aria-label': label + ' volume', onpointerdown: () => held = true, onpointerup: () => held = false, oninput: e => { o.textContent = e.target.value; call('mixer.set', { app, volume: e.target.value / 100 }).catch(fail); } }), o); };
+    const read = async () => { if (held || c.contains(document.activeElement) && document.activeElement.tagName === 'SELECT') return; let m; try { m = await call('mixer.list'); } catch (e) { return c.replaceChildren(el('p.empty', {}, e.message)); } if (held) return;
+      c.replaceChildren(el('div.top', {}, el('select', { 'aria-label': 'Output device', onchange: e => { const id = e.target.value; e.target.blur(); call('mixer.device', { id }).then(read, fail); } }, m.devices.map(d => el('option', { value: d.id, selected: d.on }, d.name))), el('button', { onclick: () => call('apps.launch', { id: 'EarTrumpet' }).catch(fail) }, 'EarTrumpet')),
+        el('div.rows', {}, row('Everything', undefined, m.master, m.muted), ...m.apps.map(a => row(a.name, a.name, a.volume, a.muted)))); };
+    every(3000, read); } };

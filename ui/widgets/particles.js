@@ -1,0 +1,7 @@
+import { wipe } from '../core.js';
+export default { name: 'Falling particles', about: 'Rain, snow or petals over the wallpaper', size: [2560, 1392], defaults: { kind: 'Snow', amount: 60 }, settings: [{ key: 'kind', label: 'Kind', type: 'choice', options: ['Snow', 'Rain', 'Petals'] }, { key: 'amount', label: 'Amount', type: 'range', min: 10, max: 250 }],
+  mount(root, { opts, on, frame, el }) { const c = el('canvas'), g = c.getContext('2d'); root.append(c); let col = '#fff', last = 0; on('theme', t => col = t.accent);
+    const R = Math.random, p = Array.from({ length: opts.amount }, () => ({ x: R(), y: R(), s: .4 + R(), a: R() * 6 })), rain = opts.kind === 'Rain', petal = opts.kind === 'Petals';
+    frame(t => { const dt = Math.min(t - last, 100) / 1000; last = t; const W = root.clientWidth, H = root.clientHeight; wipe(c, W, H); g.fillStyle = petal || rain ? col : '#fff';
+      for (const o of p) { o.y += dt * o.s * (rain ? 1.1 : .06); o.a += dt; o.x += rain ? 0 : Math.sin(o.a) * .0006 + (petal ? .0004 : 0); if (o.y > 1.03) { o.y = -.03; o.x = R(); } g.globalAlpha = .25 + o.s * .35; const x = (o.x % 1) * W, y = o.y * H;
+        if (rain) g.fillRect(x, y, 1.2, 16 * o.s); else if (petal) { g.save(); g.translate(x, y); g.rotate(o.a); g.beginPath(); g.ellipse(0, 0, 7 * o.s, 3.4 * o.s * Math.abs(Math.cos(o.a * 1.7)) + 1, 0, 0, 7); g.fill(); g.restore(); } else { g.beginPath(); g.arc(x, y, 2.6 * o.s, 0, 7); g.fill(); } } }); } };

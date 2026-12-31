@@ -1,0 +1,547 @@
+{
+  "display": {
+    "monitor": ""
+  },
+  "theme": {
+    "accent": "auto",
+    "card": 45,
+    "radius": 14,
+    "font": "Segoe UI Variable Display",
+    "dim": false
+  },
+  "weather": {},
+  "music": {
+    "source": "auto"
+  },
+  "wallpaper": {
+    "enginePath": "",
+    "engineMonitor": 0,
+    "folder": ""
+  },
+  "strip": {
+    "ignore": [],
+    "only": []
+  },
+  "dock": [
+    "File Explorer",
+    "Google Chrome",
+    "Microsoft Edge",
+    "Firefox",
+    "Spotify",
+    "Discord",
+    "Steam",
+    "Settings"
+  ],
+  "widgets": [
+    {
+      "id": "visualizer",
+      "type": "visualizer",
+      "x": 0,
+      "y": 84.9,
+      "w": 2560,
+      "h": 210,
+      "opts": {}
+    },
+    {
+      "id": "date",
+      "type": "date",
+      "x": 82,
+      "y": 7,
+      "w": 430,
+      "h": 120,
+      "opts": {}
+    },
+    {
+      "id": "lyrics",
+      "type": "lyrics",
+      "x": 24,
+      "y": 24,
+      "w": 460,
+      "h": 300,
+      "opts": {}
+    },
+    {
+      "id": "ornament",
+      "type": "ornament",
+      "x": 82,
+      "y": 24,
+      "w": 260,
+      "h": 280,
+      "opts": {}
+    },
+    {
+      "id": "player",
+      "type": "player",
+      "x": 2.5,
+      "y": 55,
+      "w": 440,
+      "h": 140,
+      "opts": {}
+    },
+    {
+      "id": "weather",
+      "type": "weather",
+      "x": 2.5,
+      "y": 69,
+      "w": 380,
+      "h": 190,
+      "opts": {}
+    },
+    {
+      "id": "clock",
+      "type": "clock",
+      "x": 83.5,
+      "y": 71,
+      "w": 380,
+      "h": 170,
+      "opts": {}
+    },
+    {
+      "id": "stats",
+      "type": "stats",
+      "x": 2.5,
+      "y": 42,
+      "w": 480,
+      "h": 160,
+      "opts": {}
+    },
+    {
+      "id": "dock",
+      "type": "dock",
+      "x": 39,
+      "y": 91,
+      "w": 560,
+      "h": 78,
+      "opts": {}
+    },
+    {
+      "id": "map",
+      "type": "map",
+      "x": 89.5,
+      "y": 86,
+      "w": 240,
+      "h": 130,
+      "opts": {
+        "pin": true
+      }
+    },
+    {
+      "id": "perf",
+      "type": "perf",
+      "x": 104,
+      "y": 7,
+      "w": 1360,
+      "h": 1000,
+      "opts": {
+        "rows": 34
+      }
+    },
+    {
+      "id": "browser",
+      "type": "browser",
+      "x": 160,
+      "y": 7,
+      "w": 960,
+      "h": 760,
+      "opts": {}
+    },
+    {
+      "id": "storage",
+      "type": "storage",
+      "x": 160,
+      "y": 63,
+      "w": 460,
+      "h": 230,
+      "opts": {}
+    },
+    {
+      "id": "mixer",
+      "type": "mixer",
+      "x": -75.25,
+      "y": 8,
+      "w": 560,
+      "h": 520,
+      "opts": {}
+    },
+    {
+      "id": "calendar",
+      "type": "calendar",
+      "x": 82,
+      "y": 46,
+      "w": 400,
+      "h": 350,
+      "opts": {}
+    },
+    {
+      "id": "notes",
+      "type": "notes",
+      "x": 180,
+      "y": 63,
+      "w": 360,
+      "h": 350,
+      "opts": {}
+    }
+  ],
+  "presets": {
+    "Summer": [
+      {
+        "id": "visualizer",
+        "type": "visualizer",
+        "x": 0,
+        "y": 84.9,
+        "w": 2560,
+        "h": 210,
+        "opts": {}
+      },
+      {
+        "id": "date",
+        "type": "date",
+        "x": 82,
+        "y": 7,
+        "w": 430,
+        "h": 120,
+        "opts": {}
+      },
+      {
+        "id": "lyrics",
+        "type": "lyrics",
+        "x": 24,
+        "y": 24,
+        "w": 460,
+        "h": 300,
+        "opts": {}
+      },
+      {
+        "id": "ornament",
+        "type": "ornament",
+        "x": 82,
+        "y": 24,
+        "w": 260,
+        "h": 280,
+        "opts": {}
+      },
+      {
+        "id": "player",
+        "type": "player",
+        "x": 2.5,
+        "y": 55,
+        "w": 440,
+        "h": 140,
+        "opts": {}
+      },
+      {
+        "id": "weather",
+        "type": "weather",
+        "x": 2.5,
+        "y": 69,
+        "w": 380,
+        "h": 190,
+        "opts": {}
+      },
+      {
+        "id": "clock",
+        "type": "clock",
+        "x": 83.5,
+        "y": 71,
+        "w": 380,
+        "h": 170,
+        "opts": {}
+      },
+      {
+        "id": "stats",
+        "type": "stats",
+        "x": 2.5,
+        "y": 42,
+        "w": 480,
+        "h": 160,
+        "opts": {}
+      },
+      {
+        "id": "dock",
+        "type": "dock",
+        "x": 39,
+        "y": 91,
+        "w": 560,
+        "h": 78,
+        "opts": {}
+      }
+    ],
+    "Minimal": [
+      {
+        "id": "visualizer",
+        "type": "visualizer",
+        "x": 0,
+        "y": 84.9,
+        "w": 2560,
+        "h": 210,
+        "opts": {
+          "style": "Wave",
+          "gap": "Full width"
+        }
+      },
+      {
+        "id": "date",
+        "type": "date",
+        "x": 4,
+        "y": 8,
+        "w": 430,
+        "h": 120,
+        "opts": {}
+      },
+      {
+        "id": "player",
+        "type": "player",
+        "x": 4,
+        "y": 72,
+        "w": 440,
+        "h": 140,
+        "opts": {}
+      },
+      {
+        "id": "dock",
+        "type": "dock",
+        "x": 39,
+        "y": 90,
+        "w": 560,
+        "h": 78,
+        "opts": {}
+      }
+    ],
+    "Dashboard": [
+      {
+        "id": "clock",
+        "type": "clock",
+        "x": 3,
+        "y": 7,
+        "w": 460,
+        "h": 200,
+        "opts": {}
+      },
+      {
+        "id": "weather",
+        "type": "weather",
+        "x": 3,
+        "y": 24,
+        "w": 460,
+        "h": 230,
+        "opts": {}
+      },
+      {
+        "id": "calendar",
+        "type": "calendar",
+        "x": 3,
+        "y": 44,
+        "w": 400,
+        "h": 350,
+        "opts": {}
+      },
+      {
+        "id": "stats",
+        "type": "stats",
+        "x": 38,
+        "y": 8,
+        "w": 640,
+        "h": 210,
+        "opts": {}
+      },
+      {
+        "id": "storage",
+        "type": "storage",
+        "x": 66,
+        "y": 8,
+        "w": 380,
+        "h": 210,
+        "opts": {}
+      },
+      {
+        "id": "player",
+        "type": "player",
+        "x": 38,
+        "y": 26,
+        "w": 560,
+        "h": 170,
+        "opts": {}
+      },
+      {
+        "id": "lyrics",
+        "type": "lyrics",
+        "x": 37,
+        "y": 41,
+        "w": 600,
+        "h": 360,
+        "opts": {}
+      },
+      {
+        "id": "notes",
+        "type": "notes",
+        "x": 22,
+        "y": 44,
+        "w": 360,
+        "h": 350,
+        "opts": {}
+      },
+      {
+        "id": "dock",
+        "type": "dock",
+        "x": 39,
+        "y": 90,
+        "w": 560,
+        "h": 78,
+        "opts": {}
+      }
+    ],
+    "Everything": [
+      {
+        "id": "visualizer",
+        "type": "visualizer",
+        "x": 0,
+        "y": 84.9,
+        "w": 2560,
+        "h": 210,
+        "opts": {}
+      },
+      {
+        "id": "date",
+        "type": "date",
+        "x": 82,
+        "y": 7,
+        "w": 430,
+        "h": 120,
+        "opts": {}
+      },
+      {
+        "id": "lyrics",
+        "type": "lyrics",
+        "x": 24,
+        "y": 24,
+        "w": 460,
+        "h": 300,
+        "opts": {}
+      },
+      {
+        "id": "ornament",
+        "type": "ornament",
+        "x": 82,
+        "y": 24,
+        "w": 260,
+        "h": 280,
+        "opts": {}
+      },
+      {
+        "id": "player",
+        "type": "player",
+        "x": 2.5,
+        "y": 55,
+        "w": 440,
+        "h": 140,
+        "opts": {}
+      },
+      {
+        "id": "weather",
+        "type": "weather",
+        "x": 2.5,
+        "y": 69,
+        "w": 380,
+        "h": 190,
+        "opts": {}
+      },
+      {
+        "id": "clock",
+        "type": "clock",
+        "x": 83.5,
+        "y": 71,
+        "w": 380,
+        "h": 170,
+        "opts": {}
+      },
+      {
+        "id": "stats",
+        "type": "stats",
+        "x": 2.5,
+        "y": 42,
+        "w": 480,
+        "h": 160,
+        "opts": {}
+      },
+      {
+        "id": "dock",
+        "type": "dock",
+        "x": 39,
+        "y": 91,
+        "w": 560,
+        "h": 78,
+        "opts": {}
+      },
+      {
+        "id": "map",
+        "type": "map",
+        "x": 89.5,
+        "y": 86,
+        "w": 240,
+        "h": 130,
+        "opts": {
+          "pin": true
+        }
+      },
+      {
+        "id": "perf",
+        "type": "perf",
+        "x": 104,
+        "y": 7,
+        "w": 1360,
+        "h": 1000,
+        "opts": {
+          "rows": 34
+        }
+      },
+      {
+        "id": "browser",
+        "type": "browser",
+        "x": 160,
+        "y": 7,
+        "w": 960,
+        "h": 760,
+        "opts": {}
+      },
+      {
+        "id": "storage",
+        "type": "storage",
+        "x": 160,
+        "y": 63,
+        "w": 460,
+        "h": 230,
+        "opts": {}
+      },
+      {
+        "id": "mixer",
+        "type": "mixer",
+        "x": -75.25,
+        "y": 8,
+        "w": 560,
+        "h": 520,
+        "opts": {}
+      },
+      {
+        "id": "calendar",
+        "type": "calendar",
+        "x": 82,
+        "y": 46,
+        "w": 400,
+        "h": 350,
+        "opts": {}
+      },
+      {
+        "id": "notes",
+        "type": "notes",
+        "x": 180,
+        "y": 63,
+        "w": 360,
+        "h": 350,
+        "opts": {}
+      }
+    ]
+  },
+  "scene": {
+    "kind": ""
+  }
+}

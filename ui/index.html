@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Driftdesk</title>
+<!-- Scripts only from this folder: text from songs, agents and web pages can never run here. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; frame-src https: http://localhost:*; connect-src 'none'">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="walls"></div>
+<canvas id="scene" hidden></canvas>
+<div id="dim"></div>
+<!-- The window covers every monitor. #main is the usable part of the main one; #world runs past it onto the others. -->
+<div id="main">
+<div id="desk"><div id="world"></div></div>
+<div id="veil"></div>
+<div id="panels"></div>
+<div id="toast" role="status"></div>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+import { toast } from '../core.js';
+export default { name: 'Brightness', about: 'Each monitor, through Twinkle Tray', size: [380, 150], interactive: true,
+  mount(root, { call, el }) { const c = el('div.card'); root.append(c); let t;
+    const read = () => { c.replaceChildren(el('p.empty', {}, 'Asking your monitors…')); return call('bright.list').then(ms => c.replaceChildren(...(ms.length ? ms.map(m => { const o = el('output', {}, m.level); return el('div.vr', {}, el('span', {}, ms.filter(x => x.name === m.name).length > 1 ? `${m.name} ${m.num + 1}` : m.name), el('input', { type: 'range', min: 0, max: 100, value: m.level, 'aria-label': m.name + ' brightness', oninput: e => { o.textContent = e.target.value; clearTimeout(t); t = setTimeout(() => call('bright.set', { num: m.num, level: +e.target.value }).catch(x => toast(x.message)), 250); } }), o); }) : [el('p.empty', {}, 'No monitor accepts brightness commands. Check that DDC/CI is on in the monitor’s own menu.'), el('button', { onclick: read }, 'Try again')])), e => c.replaceChildren(el('p.empty', {}, e.message), el('button', { onclick: read }, 'Try again'))); };
+    read(); } };
